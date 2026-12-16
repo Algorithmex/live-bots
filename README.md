@@ -22,6 +22,8 @@ Data time: 2026-12-16 13:51 UTC. Copy saved: 2026-12-16 13:52 UTC.
 Equity includes the current result of open positions. All positions are listed in [JOURNAL.md](JOURNAL.md).
 <!-- LIVE:END -->
 
+The numbers in this journal are taken at the close of the last 4-hour candle. The page recalculates them with the live price, so they can differ slightly.
+
 ## What is in this repository
 
 | Path | Content |
