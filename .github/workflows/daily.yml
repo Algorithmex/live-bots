@@ -3,6 +3,7 @@ name: Daily snapshot
 on:
   schedule:
     - cron: "23 6 * * *"   # every day at 06:23 UTC
+    - cron: "23 12 * * *"  # backup run at 12:23 UTC
   workflow_dispatch:        # the "Run workflow" button
 
 permissions:
