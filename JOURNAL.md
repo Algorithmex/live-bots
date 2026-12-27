@@ -2,19 +2,19 @@
 
 A copy of the public page [algorithmex.ai/live](https://algorithmex.ai/live). Demo accounts, not real money.
 
-Data time: 2026-12-27 13:44 UTC. Copy saved: 2026-12-27 13:44 UTC.
+Data time: 2026-12-27 18:08 UTC. Copy saved: 2026-12-27 18:08 UTC.
 
 "Long + short" means that the bot holds a long and a short position at the same time.
 
 ## BTC Swing 2/5
 
-Market: BTC. Trading since 9 Dec 2026. Deposit $10,000.00. Equity $9,595.39.
+Market: BTC. Trading since 9 Dec 2026. Deposit $10,000.00. Equity $9,611.62.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-09 04:00 | 48,244.5 | 49,987.1 | −$406.35 |
+| BTC | Long + short | 2026-12-09 04:00 | 48,244.5 | 49,917.5 | −$390.12 |
 
 ### Closed positions
 
@@ -36,13 +36,13 @@ No open positions.
 
 ## TriBalance
 
-Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. Equity $10,591.90.
+Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. Equity $10,597.07.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-01 16:00 | 60,639.3 | 49,987.1 | +$790.49 |
+| BTC | Long + short | 2026-12-01 16:00 | 60,639.3 | 49,917.5 | +$795.66 |
 
 ### Closed positions
 
@@ -55,13 +55,13 @@ Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. E
 
 ## TriBalance Max
 
-Market: BTC · HYPE · altcoins. Trading since 6 Dec 2026. Deposit $10,000.00. Equity $9,328.93.
+Market: BTC · HYPE · altcoins. Trading since 6 Dec 2026. Deposit $10,000.00. Equity $9,345.71.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-06 16:00 | 46,671.3 | 49,987.1 | −$799.27 |
+| BTC | Long + short | 2026-12-06 16:00 | 46,671.3 | 49,917.5 | −$782.49 |
 
 ### Closed positions
 
