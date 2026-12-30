@@ -1,7 +1,7 @@
 {
-  "saved_at": "2026-12-30T14:34Z",
+  "saved_at": "2026-12-30T19:44Z",
   "source": "https://algorithmex.ai/live",
-  "updated": "2026-12-30T14:34Z",
+  "updated": "2026-12-30T19:44Z",
   "bots": [
     {
       "id": "btc-swing",
@@ -9,15 +9,15 @@
       "coins_en": "BTC",
       "deposit": 10000.0,
       "start": "2026-12-09T07:17Z",
-      "equity": 10279.47,
+      "equity": 10272.72,
       "open": [
         {
           "coin": "BTC",
           "side": "both",
           "t": "2026-12-09T04:00Z",
           "entry": 48373.495596,
-          "px": 48656.8,
-          "pnl": 6.07
+          "px": 48870.1,
+          "pnl": -0.68
         }
       ],
       "closed": [
@@ -47,15 +47,15 @@
       "coins_en": "HYPE",
       "deposit": 10000.0,
       "start": "2026-12-09T07:17Z",
-      "equity": 9892.04,
+      "equity": 10188.18,
       "open": [
         {
           "coin": "HYPE",
           "side": "short",
           "t": "2026-12-29T17:00Z",
           "entry": 64.791,
-          "px": 65.66100190262604,
-          "pnl": -273.43
+          "px": 64.72198657328033,
+          "pnl": 21.69
         }
       ],
       "closed": [
@@ -76,23 +76,23 @@
       "coins_en": "BTC · HYPE · altcoins",
       "deposit": 10000.0,
       "start": "2026-12-01T16:20Z",
-      "equity": 10318.43,
+      "equity": 10446.39,
       "open": [
         {
           "coin": "HYPE",
           "side": "short",
           "t": "2026-12-29T17:00Z",
           "entry": 64.791,
-          "px": 65.66100214327551,
-          "pnl": -115.16
+          "px": 64.72202535977678,
+          "pnl": 9.13
         },
         {
           "coin": "BTC",
           "side": "both",
           "t": "2026-12-01T16:00Z",
           "entry": 60639.3,
-          "px": 48656.8,
-          "pnl": -181.46
+          "px": 48870.1,
+          "pnl": -178.23
         }
       ],
       "closed": [
@@ -149,23 +149,23 @@
       "coins_en": "BTC · HYPE · altcoins",
       "deposit": 10000.0,
       "start": "2026-12-06T16:54Z",
-      "equity": 9476.05,
+      "equity": 9623.42,
       "open": [
         {
           "coin": "HYPE",
           "side": "short",
           "t": "2026-12-29T17:00Z",
           "entry": 64.791,
-          "px": 65.66101944317836,
-          "pnl": -187.51
+          "px": 64.72200533774165,
+          "pnl": 14.87
         },
         {
           "coin": "BTC",
           "side": "both",
           "t": "2026-12-06T16:00Z",
           "entry": 46674.519957,
-          "px": 48656.8,
-          "pnl": -517.25
+          "px": 48870.1,
+          "pnl": -572.95
         }
       ],
       "closed": [
