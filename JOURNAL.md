@@ -2,19 +2,19 @@
 
 A copy of the public page [algorithmex.ai/live](https://algorithmex.ai/live). Demo accounts, not real money.
 
-Data time: 2026-12-31 14:45 UTC. Copy saved: 2026-12-31 14:45 UTC.
+Data time: 2026-12-31 19:59 UTC. Copy saved: 2026-12-31 19:59 UTC.
 
 "Long + short" means that the bot holds a long and a short position at the same time.
 
 ## BTC Swing 2/5
 
-Market: BTC. Trading since 9 Dec 2026. Deposit $10,000.00. Equity $10,204.18.
+Market: BTC. Trading since 9 Dec 2026. Deposit $10,000.00. Equity $10,249.40.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-09 04:00 | 48,373.495596 | 51,049.4 | −$69.64 |
+| BTC | Long + short | 2026-12-09 04:00 | 48,373.495596 | 49,620.8 | −$24.43 |
 
 ### Closed positions
 
@@ -40,13 +40,13 @@ No open positions.
 
 ## TriBalance
 
-Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. Equity $10,093.13.
+Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. Equity $10,071.50.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-01 16:00 | 60,639.3 | 51,049.4 | −$145.23 |
+| BTC | Long + short | 2026-12-01 16:00 | 60,639.3 | 49,620.8 | −$166.86 |
 
 ### Closed positions
 
@@ -61,13 +61,13 @@ Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. E
 
 ## TriBalance Max
 
-Market: BTC · HYPE · altcoins. Trading since 6 Dec 2026. Deposit $10,000.00. Equity $8,429.39.
+Market: BTC · HYPE · altcoins. Trading since 6 Dec 2026. Deposit $10,000.00. Equity $8,802.45.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-06 16:00 | 46,674.519957 | 51,049.4 | −$1,142.05 |
+| BTC | Long + short | 2026-12-06 16:00 | 46,674.519957 | 49,620.8 | −$768.99 |
 
 ### Closed positions
 
