@@ -10,14 +10,14 @@ A daily copy of the public page [algorithmex.ai/live](https://algorithmex.ai/liv
 ## Current state
 
 <!-- LIVE:START -->
-Data time: 2027-01-01 15:12 UTC. Copy saved: 2027-01-01 15:12 UTC.
+Data time: 2027-01-01 20:07 UTC. Copy saved: 2027-01-01 20:07 UTC.
 
 | Bot | Market | Trading since | Deposit | Equity | Result | Open positions | Closed positions |
 |---|---|---|---:|---:|---:|---:|---:|
-| BTC Swing 2/5 | BTC | 9 Dec 2026 | $10,000.00 | $10,255.06 | +$255.06 (+2.55%) | 1 | 2 |
+| BTC Swing 2/5 | BTC | 9 Dec 2026 | $10,000.00 | $10,267.07 | +$267.07 (+2.67%) | 1 | 2 |
 | HYPE Breakout | HYPE | 9 Dec 2026 | $10,000.00 | $9,271.59 | −$728.41 (−7.28%) | 0 | 2 |
-| TriBalance | BTC · HYPE · altcoins | 1 Dec 2026 | $10,000.00 | $10,068.79 | +$68.79 (+0.69%) | 1 | 6 |
-| TriBalance Max | BTC · HYPE · altcoins | 6 Dec 2026 | $10,000.00 | $8,849.15 | −$1,150.85 (−11.51%) | 1 | 4 |
+| TriBalance | BTC · HYPE · altcoins | 1 Dec 2026 | $10,000.00 | $10,063.04 | +$63.04 (+0.63%) | 1 | 6 |
+| TriBalance Max | BTC · HYPE · altcoins | 6 Dec 2026 | $10,000.00 | $8,948.28 | −$1,051.72 (−10.52%) | 1 | 4 |
 
 Equity includes the current result of open positions. All positions are listed in [JOURNAL.md](JOURNAL.md).
 <!-- LIVE:END -->

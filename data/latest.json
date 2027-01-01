@@ -1,7 +1,7 @@
 {
-  "saved_at": "2027-01-01T15:12Z",
+  "saved_at": "2027-01-01T20:07Z",
   "source": "https://algorithmex.ai/live",
-  "updated": "2027-01-01T15:12Z",
+  "updated": "2027-01-01T20:07Z",
   "bots": [
     {
       "id": "btc-swing",
@@ -9,15 +9,15 @@
       "coins_en": "BTC",
       "deposit": 10000.0,
       "start": "2026-12-09T07:17Z",
-      "equity": 10255.06,
+      "equity": 10267.07,
       "open": [
         {
           "coin": "BTC",
           "side": "both",
           "t": "2026-12-09T04:00Z",
           "entry": 48373.495596,
-          "px": 49445.2,
-          "pnl": -18.88
+          "px": 49067.2,
+          "pnl": -6.91
         }
       ],
       "closed": [
@@ -76,15 +76,15 @@
       "coins_en": "BTC · HYPE · altcoins",
       "deposit": 10000.0,
       "start": "2026-12-01T16:20Z",
-      "equity": 10068.79,
+      "equity": 10063.04,
       "open": [
         {
           "coin": "BTC",
           "side": "both",
           "t": "2026-12-01T16:00Z",
           "entry": 60639.3,
-          "px": 49445.2,
-          "pnl": -169.52
+          "px": 49067.2,
+          "pnl": -175.25
         }
       ],
       "closed": [
@@ -150,15 +150,15 @@
       "coins_en": "BTC · HYPE · altcoins",
       "deposit": 10000.0,
       "start": "2026-12-06T16:54Z",
-      "equity": 8849.15,
+      "equity": 8948.28,
       "open": [
         {
           "coin": "BTC",
           "side": "both",
           "t": "2026-12-06T16:00Z",
           "entry": 46674.519957,
-          "px": 49445.2,
-          "pnl": -723.13
+          "px": 49067.2,
+          "pnl": -624.42
         }
       ],
       "closed": [
