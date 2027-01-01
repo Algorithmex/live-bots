@@ -1,0 +1,204 @@
+{
+  "saved_at": "2027-01-01T15:12Z",
+  "source": "https://algorithmex.ai/live",
+  "updated": "2027-01-01T15:12Z",
+  "bots": [
+    {
+      "id": "btc-swing",
+      "name": "BTC Swing 2/5",
+      "coins_en": "BTC",
+      "deposit": 10000.0,
+      "start": "2026-12-09T07:17Z",
+      "equity": 10255.06,
+      "open": [
+        {
+          "coin": "BTC",
+          "side": "both",
+          "t": "2026-12-09T04:00Z",
+          "entry": 48373.495596,
+          "px": 49445.2,
+          "pnl": -18.88
+        }
+      ],
+      "closed": [
+        {
+          "coin": "BTC",
+          "side": "short",
+          "t_in": "2026-12-09T04:00Z",
+          "t_out": "2026-12-24T00:00Z",
+          "entry": 48244.5,
+          "exit": 47141.9,
+          "pnl": 246.67
+        },
+        {
+          "coin": "BTC",
+          "side": "long",
+          "t_in": "2026-12-09T04:00Z",
+          "t_out": "2026-12-25T04:00Z",
+          "entry": 48244.5,
+          "exit": 49810.0,
+          "pnl": 29.5
+        }
+      ]
+    },
+    {
+      "id": "hype-breakout",
+      "name": "HYPE Breakout",
+      "coins_en": "HYPE",
+      "deposit": 10000.0,
+      "start": "2026-12-09T07:17Z",
+      "equity": 9271.59,
+      "open": [],
+      "closed": [
+        {
+          "coin": "HYPE",
+          "side": "long",
+          "t_in": "2026-12-10T23:00Z",
+          "t_out": "2026-12-13T23:00Z",
+          "entry": 60.206,
+          "exit": 61.448,
+          "pnl": 191.1
+        },
+        {
+          "coin": "HYPE",
+          "side": "short",
+          "t_in": "2026-12-29T17:00Z",
+          "t_out": "2026-12-31T00:00Z",
+          "entry": 64.791,
+          "exit": 67.575,
+          "pnl": -890.33
+        }
+      ]
+    },
+    {
+      "id": "tribalance",
+      "name": "TriBalance",
+      "coins_en": "BTC · HYPE · altcoins",
+      "deposit": 10000.0,
+      "start": "2026-12-01T16:20Z",
+      "equity": 10068.79,
+      "open": [
+        {
+          "coin": "BTC",
+          "side": "both",
+          "t": "2026-12-01T16:00Z",
+          "entry": 60639.3,
+          "px": 49445.2,
+          "pnl": -169.52
+        }
+      ],
+      "closed": [
+        {
+          "coin": "BTC",
+          "side": "short",
+          "t_in": "2026-12-01T16:00Z",
+          "t_out": "2026-12-03T08:00Z",
+          "entry": 60639.3,
+          "exit": 52493.6,
+          "pnl": 600.79
+        },
+        {
+          "coin": "BTC",
+          "side": "short",
+          "t_in": "2026-12-01T16:00Z",
+          "t_out": "2026-12-04T20:00Z",
+          "entry": 60639.3,
+          "exit": 45466.8,
+          "pnl": 221.38
+        },
+        {
+          "coin": "HYPE",
+          "side": "long",
+          "t_in": "2026-12-04T23:00Z",
+          "t_out": "2026-12-07T23:00Z",
+          "entry": 61.572,
+          "exit": 57.766,
+          "pnl": -281.65
+        },
+        {
+          "coin": "HYPE",
+          "side": "long",
+          "t_in": "2026-12-10T23:00Z",
+          "t_out": "2026-12-13T23:00Z",
+          "entry": 60.206,
+          "exit": 61.448,
+          "pnl": 79.11
+        },
+        {
+          "coin": "BTC",
+          "side": "short",
+          "t_in": "2026-12-01T16:00Z",
+          "t_out": "2026-12-24T08:00Z",
+          "entry": 60639.3,
+          "exit": 48307.0,
+          "pnl": 6.28
+        },
+        {
+          "coin": "HYPE",
+          "side": "short",
+          "t_in": "2026-12-29T17:00Z",
+          "t_out": "2026-12-31T00:00Z",
+          "entry": 64.791,
+          "exit": 67.575,
+          "pnl": -374.98
+        }
+      ]
+    },
+    {
+      "id": "tribalance-max",
+      "name": "TriBalance Max",
+      "coins_en": "BTC · HYPE · altcoins",
+      "deposit": 10000.0,
+      "start": "2026-12-06T16:54Z",
+      "equity": 8849.15,
+      "open": [
+        {
+          "coin": "BTC",
+          "side": "both",
+          "t": "2026-12-06T16:00Z",
+          "entry": 46674.519957,
+          "px": 49445.2,
+          "pnl": -723.13
+        }
+      ],
+      "closed": [
+        {
+          "coin": "HYPE",
+          "side": "long",
+          "t_in": "2026-12-10T23:00Z",
+          "t_out": "2026-12-13T23:00Z",
+          "entry": 60.206,
+          "exit": 61.448,
+          "pnl": 132.49
+        },
+        {
+          "coin": "BTC",
+          "side": "short",
+          "t_in": "2026-12-06T16:00Z",
+          "t_out": "2026-12-20T00:00Z",
+          "entry": 46675.1237,
+          "exit": 46481.1,
+          "pnl": 0.49
+        },
+        {
+          "coin": "BTC",
+          "side": "long",
+          "t_in": "2026-12-06T16:00Z",
+          "t_out": "2026-12-25T04:00Z",
+          "entry": 46671.3,
+          "exit": 49810.0,
+          "pnl": 62.1
+        },
+        {
+          "coin": "HYPE",
+          "side": "short",
+          "t_in": "2026-12-29T17:00Z",
+          "t_out": "2026-12-31T00:00Z",
+          "entry": 64.791,
+          "exit": 67.575,
+          "pnl": -610.55
+        }
+      ]
+    }
+  ]
+}
