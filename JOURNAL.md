@@ -2,19 +2,19 @@
 
 A copy of the public page [algorithmex.ai/live](https://algorithmex.ai/live). Demo accounts, not real money.
 
-Data time: 2027-01-01 20:07 UTC. Copy saved: 2027-01-01 20:07 UTC.
+Data time: 2027-01-02 13:56 UTC. Copy saved: 2027-01-02 13:56 UTC.
 
 "Long + short" means that the bot holds a long and a short position at the same time.
 
 ## BTC Swing 2/5
 
-Market: BTC. Trading since 9 Dec 2026. Deposit $10,000.00. Equity $10,267.07.
+Market: BTC. Trading since 9 Dec 2026. Deposit $10,000.00. Equity $10,327.43.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-09 04:00 | 48,373.495596 | 49,067.2 | −$6.91 |
+| BTC | Long + short | 2026-12-09 04:00 | 48,373.495596 | 47,156.1 | +$53.57 |
 
 ### Closed positions
 
@@ -40,13 +40,13 @@ No open positions.
 
 ## TriBalance
 
-Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. Equity $10,063.04.
+Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. Equity $10,034.16.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-01 16:00 | 60,639.3 | 49,067.2 | −$175.25 |
+| BTC | Long + short | 2026-12-01 16:00 | 60,639.3 | 47,156.1 | −$204.19 |
 
 ### Closed positions
 
@@ -61,13 +61,13 @@ Market: BTC · HYPE · altcoins. Trading since 1 Dec 2026. Deposit $10,000.00. E
 
 ## TriBalance Max
 
-Market: BTC · HYPE · altcoins. Trading since 6 Dec 2026. Deposit $10,000.00. Equity $8,948.28.
+Market: BTC · HYPE · altcoins. Trading since 6 Dec 2026. Deposit $10,000.00. Equity $9,446.39.
 
 ### Open positions
 
 | Coin | Side | Opened (UTC) | Entry price | Current price | Current result |
 |---|---|---|---:|---:|---:|
-| BTC | Long + short | 2026-12-06 16:00 | 46,674.519957 | 49,067.2 | −$624.42 |
+| BTC | Long + short | 2026-12-06 16:00 | 46,674.519957 | 47,156.1 | −$125.37 |
 
 ### Closed positions
 
